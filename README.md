@@ -31,6 +31,10 @@ I build and grow **WordPress websites**: fast, easy to edit and ready for search
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
 </p>
 
+## 🎨 Zavyx Themes
+
+I run **[Zavyx Themes](https://zavyxthemes.store/)**, a shop for ready-made WordPress themes. App and APK themes are ready now; business, blog, SaaS and portfolio themes come next. I also take custom WordPress work.
+
 ## 🧩 Side project: Zavyx
 
 In my spare time I make **[Zavyx](https://github.com/mohammadibrahimdev/zavyx)** — free, open-source
